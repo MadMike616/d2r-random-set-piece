@@ -33,7 +33,7 @@ namespace {
 namespace fs = std::filesystem;
 
 constexpr char PluginId[] = "random-set-piece";
-constexpr char PluginVersion[] = "1.4.6";
+constexpr char PluginVersion[] = "1.4.7";
 constexpr char ConvertTarget[] = "HoradricCubePanelMessage";
 constexpr char ConvertCommand[] = "Convert";
 constexpr std::array RequiredTables{L"sets.txt", L"setitems.txt"};

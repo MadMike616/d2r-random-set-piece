@@ -1,8 +1,10 @@
 # Random Set Piece
 
+Current release: **1.4.7**. Windows x64; **D2RLoader 1.4.1-beta / Plugin ABI 5**. Built with PluginSDK 0.5.0, pinned to `8d6bf3633554800f0f870d9ae84fc1935ce223a3`. Existing native byte/layout validation remains enabled.
+
 Random Set Piece adds a Horadric Cube recipe to D2RLoader:
 
-**Author:** MadMike · **Version:** 1.4.5
+**Author:** MadMike · **Version:** 1.4.7
 
 ~~~text
 1 set item + optional ingredient X + optional ingredient Y
@@ -11,7 +13,7 @@ Random Set Piece adds a Horadric Cube recipe to D2RLoader:
 
 ## Compatibility
 
-Uses D2RLoader PluginSDK 0.4.0 and Plugin ABI 4. Earlier versions were tested with Diablo II: Resurrected 3.3.93847.
+Uses D2RLoader PluginSDK 0.5.0 and Plugin ABI 5. Earlier versions were tested with Diablo II: Resurrected 3.3.93847.
 
 ## Installation and game tables
 
@@ -56,7 +58,7 @@ table_directory = ""
 
 ## Build
 
-Building requires Windows x64, CMake 3.29 or newer, Visual Studio 2022 or newer with the Windows SDK, and D2RLoader PluginSDK 0.4.0 (Plugin ABI 4).
+Building requires Windows x64, CMake 3.29 or newer, Visual Studio 2022 or newer with the Windows SDK, and D2RLoader PluginSDK 0.5.0 (Plugin ABI 5).
 
 To build offline, provide a local PluginSDK checkout with `RANDOM_SET_PIECE_LOCAL_SDK_DIR`:
 
@@ -89,3 +91,8 @@ After successful first-run setup, the plugin records a completion token in its T
 Later launches still read the installed tables for rerolling. A nonblank `table_directory` remains a read-only override.
 
 To rerun setup intentionally, close the game and set `complete = false` in the relevant token section (`[installation]` by default).
+
+
+If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
+
+ABI 5 configuration: embedded defaults include `[iht] exclude = false`; existing exclusion choices and settings are retained. A previously absent loader TOML can be created from these defaults on first load.

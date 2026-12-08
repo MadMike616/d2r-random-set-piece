@@ -1,5 +1,5 @@
-## Changes
+# Random Set Piece 1.4.7
 
-- Successful first-run file setup now records a completion token in the plugin TOML and is skipped on later launches.
-- Existing installations and user settings are preserved; unsuccessful setup can be retried.
-- Later launches use the installed tables without repeating base-file copies.
+- Update set-piece rerolling to Plugin ABI 5 while preserving ingredients, probabilities and existing settings.
+
+Windows x64; D2RLoader 1.4.1-beta, Plugin ABI 5. Preserve existing configuration and user data when updating.
